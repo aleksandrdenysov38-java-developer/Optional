@@ -1,7 +1,7 @@
 ### IntelliJ IDEA ###
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
+!src/app/main/**/out/
+!src/app/test/**/out/
 .idea/
 *.iml
 
@@ -14,8 +14,8 @@ out/
 .springBeans
 .sts4-cache
 bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
+!src/app/main/**/bin/
+!src/app/test/**/bin/
 
 ### NetBeans ###
 /nbproject/private/
